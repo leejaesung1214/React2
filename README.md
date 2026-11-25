@@ -175,3 +175,14 @@ SNS에 링크를 공유할 때
 
 ---
 
+# 13주차 Next.js
+
+- `fetch()` : HTTP 요청을 보내는 함수로 기본적으로 GET 방식 사용
+- `Promise` : 비동기 작업의 결과를 처리하며 resolve와 reject를 통해 성공 및 실패 처리
+- `resolve`, `reject` : Promise 내부에서 자동으로 전달되는 성공 및 실패 처리 함수
+- `.then()` : Promise가 성공적으로 처리되면 콜백 함수를 실행
+- `res.ok`, `res.status` : HTTP 응답의 성공 여부와 상태 코드 확인
+- `res.json()` : 응답 본문을 JSON으로 파싱하여 JavaScript 데이터로 변환
+- `예외 처리` : HTTP 404, 500 오류 및 JSON 파싱 오류는 별도로 처리해야 함
+
+---
