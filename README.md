@@ -186,3 +186,15 @@ SNS에 링크를 공유할 때
 - `예외 처리` : HTTP 404, 500 오류 및 JSON 파싱 오류는 별도로 처리해야 함
 
 ---
+
+# 14주차 Next.js
+
+- `Streaming` : 데이터가 준비된 부분부터 순차적으로 화면에 표시하는 방식
+- `loading.tsx` : 데이터 로딩 중 표시할 UI를 구성하며 page.tsx와 같은 디렉토리에 생성
+- `Suspense` : 컴포넌트 단위로 로딩 화면을 설정하고 세분화된 스트리밍 구현
+- `next/font/google` : Google Fonts를 가져와 프로젝트에 적용
+- `snake_case` : 여러 단어로 구성된 Google Fonts 이름을 언더바로 연결하여 사용
+- `Deploying` : Node.js 서버, Docker 컨테이너, 정적 내보내기 등을 이용한 배포
+- `build`, `start` : package.json의 스크립트를 이용해 배포용 프로젝트를 빌드하고 실행
+
+---
